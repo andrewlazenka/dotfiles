@@ -25,3 +25,6 @@ node_modules
 .config/openlogi/*.sock
 .config/openlogi/overlay.claim
 .config/openlogi/config.toml.backup.*
+
+# fff (pi file finder) frecency/history LMDB runtime state.
+.pi/agent/fff/
