@@ -12,6 +12,12 @@
     },
     "executor": {
       "url": "https://mcp.executor.sh/mcp"
+    },
+    "browse": {
+      "command": "/Users/andrewlazenka/.local/bin/browse",
+      "args": [
+        "mcp"
+      ]
     }
   }
 }
