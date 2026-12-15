@@ -11,16 +11,13 @@
       "enabled": false
     },
     "executor": {
-      "url": "https://mcp.executor.sh/mcp"
+      "url": "https://executor.tail9bdcac.ts.net/mcp"
     },
     "browse": {
       "command": "/Users/andrewlazenka/.local/bin/browse",
       "args": [
         "mcp"
       ]
-    },
-    "openseo": {
-      "url": "https://openseo.tail9bdcac.ts.net/mcp"
     }
   }
 }
