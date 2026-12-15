@@ -18,6 +18,9 @@
       "args": [
         "mcp"
       ]
+    },
+    "openseo": {
+      "url": "https://openseo.tail9bdcac.ts.net/mcp"
     }
   }
 }
