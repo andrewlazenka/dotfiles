@@ -17,5 +17,13 @@
   "defaultTools": [
     "+codemode"
   ],
-  "deviceId": "757fbf99-7b01-4c16-ae17-57b3afb99650"
+  "deviceId": "757fbf99-7b01-4c16-ae17-57b3afb99650",
+  "enabledModels": [
+    "openai-codex/gpt-6.2-sol",
+    "claude-code/claude-opus-5-5",
+    "openai-codex/gpt-6-luna",
+    "openrouter/google/gemini-4-neon",
+    "openrouter/deepseek/deepseek-v4.1-flash-1214",
+    "openrouter/moonshotai/kimi-k3.1-pro"
+  ]
 }
