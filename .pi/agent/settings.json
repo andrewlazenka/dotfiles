@@ -1,16 +1,29 @@
 {
-  "lastChangelogVersion": "0.84.2",
+  "lastChangelogVersion": "1.8.0",
   "terminal": {
     "showTerminalProgress": true
   },
   "steeringMode": "one-at-a-time",
   "followUpMode": "one-at-a-time",
   "quietStartup": true,
-  "theme": "tokyonight-night",
-  "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-5.6-sol",
+  "defaultProvider": "claude-code",
+  "defaultModel": "claude-opus-5-5",
   "defaultThinkingLevel": "medium",
   "packages": [
-    "npm:pi-mcp-adapter"
+    "npm:@ff-labs/pi-fff",
+    "npm:@plannotator/pi-extension",
+    "https://github.com/earendil-works/pi-claude-code"
+  ],
+  "defaultTools": [
+    "+codemode"
+  ],
+  "deviceId": "757fbf99-7b01-4c16-ae17-57b3afb99650",
+  "enabledModels": [
+    "openai-codex/gpt-6.2-sol",
+    "claude-code/claude-opus-5-5",
+    "openai-codex/gpt-6-luna",
+    "openrouter/google/gemini-4-neon",
+    "openrouter/deepseek/deepseek-v4.1-flash-1214",
+    "openrouter/moonshotai/kimi-k3.1-pro"
   ]
 }

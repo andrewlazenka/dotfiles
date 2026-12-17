@@ -112,7 +112,5 @@ brew "hunk"
 
 # Zsh plugins and prompt
 brew "starship"
-brew "zsh-autosuggestions"
-brew "zsh-syntax-highlighting"
 brew "zsh-completions"
 brew "zsh-history-substring-search"
