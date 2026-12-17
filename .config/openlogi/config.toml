@@ -17,19 +17,19 @@ appearance = "system"
 [devices]
 
 [devices."camera:046d:085e:serial:96105249".camera_controls]
-zoom = 125
+zoom = 134
 exposure_auto = 0
-exposure = 199
-contrast = 120
+exposure = 312
+contrast = 104
 power_line_frequency = 2
 focus_auto = 0
 focus = 20
-saturation = 126
-sharpness = 132
-brightness = 128
+saturation = 102
+sharpness = 120
+brightness = 134
 low_light_compensation = 0
 white_balance_auto = 0
-white_balance = 3882
+white_balance = 4400
 
 [devices."direct:046d:b023:unit:f299d469".identity]
 display_name = "MX Master 3"
